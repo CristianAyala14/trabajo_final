@@ -30,3 +30,7 @@ La documentación completa se encuentra en **[docs](docs/README.md)**:
 - [Historias de usuario y casos de uso](docs/casos-de-uso.md).
 - [Procesos y cálculos](docs/procesos-y-calculos.md).
 - [Arquitectura](docs/arquitectura.md), [alcance](docs/alcance.md) y [glosario](docs/glosario.md).
+
+## Ejecución local
+
+La [guía de instalación del backend](trabajo-final-back/README.md) incluye la creación de una base PostgreSQL vacía, la configuración local, las migraciones y los comandos para iniciar API y frontend. La verificación inicial corresponde al módulo Clientes.

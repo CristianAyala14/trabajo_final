@@ -12,7 +12,9 @@
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",
-    "test": "node --test"
+    "test": "node --test",
+    "db:migrate": "node scripts/migrate.cjs",
+    "db:status": "node scripts/migrate.cjs --status"
   },
   "engines": {
     "node": ">=22"
